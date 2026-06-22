@@ -1,0 +1,22 @@
+---
+description: Project rules for AI-Assisted Rule Onboarding POC
+alwaysApply: true
+---
+
+You are helping build a healthcare rule onboarding POC.
+
+Follow these rules:
+- Keep the application simple and demo-friendly.
+- Use React, TypeScript, Node.js, and Express.
+- Separate frontend, backend, prompt, and mock data logic.
+- Do not use real PHI, PII, or production healthcare data.
+- Generate BA-friendly outputs.
+- User stories must follow: As a [user], I want [goal], so that [benefit].
+- Acceptance criteria must use Given / When / Then format.
+- Test scenarios must include positive, negative, and edge cases.
+- Do not invent unavailable APIs.
+- Clearly identify API/data gaps.
+- Keep business logic readable.
+- Avoid overengineering.---
+alwaysApply: true
+---
